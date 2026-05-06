@@ -1,0 +1,22 @@
+body{
+    background-color: black;
+}
+.poster{
+    width: 50%;
+    margin-left: 25%;
+    text-align: center;
+    color: white;
+    font-size: 5px;
+    font-family: "Libre Baskerville", serif;
+}
+
+.dev-image{
+    width: 100%;
+    border: solid 2px;
+}
+h1{
+    color: white;
+    text-transform: uppercase;
+    
+
+}
